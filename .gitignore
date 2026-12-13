@@ -1,0 +1,15 @@
+ # Secrets
+.env
+
+
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Playwright MCP browser snapshots and logs record typed credentials
+.playwright-mcp/
